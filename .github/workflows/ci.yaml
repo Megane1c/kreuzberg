@@ -84,7 +84,7 @@ jobs:
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Install C/C++ tools
         run: |
@@ -192,7 +192,7 @@ jobs:
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space before setup
         uses: kreuzberg-dev/actions/free-disk-space-linux@v1
@@ -234,7 +234,7 @@ jobs:
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Setup Rust
         uses: kreuzberg-dev/actions/setup-rust@v1
@@ -265,7 +265,7 @@ jobs:
       core: ${{ steps.filter.outputs.core }}
       docs: ${{ steps.filter.outputs.docs }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: dorny/paths-filter@v4
         id: filter
         with:
@@ -381,7 +381,7 @@ jobs:
           - os: windows-latest
             target: x86_64-pc-windows-msvc
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -482,7 +482,7 @@ jobs:
           - os: windows-latest
             target: x86_64-pc-windows-msvc
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -591,7 +591,7 @@ jobs:
           - cli
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Free up disk space
         shell: bash
@@ -664,7 +664,7 @@ jobs:
           - cli
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Free up disk space
         shell: bash
@@ -809,7 +809,7 @@ jobs:
             platform: windows-x86_64
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -942,7 +942,7 @@ jobs:
     timeout-minutes: 180
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Setup Rust
         uses: kreuzberg-dev/actions/setup-rust@v1
@@ -1001,7 +1001,7 @@ jobs:
             platform: windows-x64
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Dump system information
@@ -1163,7 +1163,7 @@ jobs:
     # compile kreuzberg-ffi as a crate dependency via `cargo build`. It cannot use the pre-built
     # FFI artifact from build-ffi, so build-ruby does NOT depend on build-ffi.
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -1436,7 +1436,7 @@ jobs:
         php-version: ["8.4"]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -1594,7 +1594,7 @@ jobs:
           - os: windows-latest
             target: x86_64-pc-windows-msvc
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -1673,7 +1673,7 @@ jobs:
         os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -1804,7 +1804,7 @@ jobs:
         os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Enable symlinks on Windows
@@ -1922,7 +1922,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Setup Rust
         uses: kreuzberg-dev/actions/setup-rust@v1
@@ -1981,7 +1981,7 @@ jobs:
       TRANSFORMERS_CACHE: ~/.cache/huggingface
       RUSTC_WRAPPER: ""
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -2088,7 +2088,7 @@ jobs:
             coverage: false
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -2181,7 +2181,7 @@ jobs:
     env:
       RUSTC_WRAPPER: ""
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -2312,7 +2312,7 @@ jobs:
     env:
       RUSTC_WRAPPER: ""
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -2423,7 +2423,7 @@ jobs:
         os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -2635,7 +2635,7 @@ jobs:
     env:
       KREUZBERG_FFI_DIR: ${{ github.workspace }}/target/release
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -2782,7 +2782,7 @@ jobs:
         os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Enable symlinks on Windows
@@ -2912,7 +2912,7 @@ jobs:
     env:
       KREUZBERG_BUILD: "1"
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -3090,7 +3090,7 @@ jobs:
     env:
       RUSTC_WRAPPER: ""
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -3182,7 +3182,7 @@ jobs:
           - os: windows-latest
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -3289,7 +3289,7 @@ jobs:
             target: x86_64-pc-windows-msvc
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies
@@ -3354,7 +3354,7 @@ jobs:
         os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         id: checkout
 
       - name: Install system dependencies

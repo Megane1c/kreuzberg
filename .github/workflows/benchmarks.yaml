@@ -52,7 +52,7 @@ jobs:
     outputs:
       artifact-name: benchmarks-target
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -151,7 +151,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -216,7 +216,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -286,7 +286,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -365,7 +365,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -447,7 +447,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -529,7 +529,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -625,7 +625,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -711,7 +711,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -813,7 +813,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -910,7 +910,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1002,7 +1002,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1083,7 +1083,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1178,7 +1178,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1252,7 +1252,7 @@ jobs:
         mode: [single-file]
         shard: [1, 2, 3]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1316,7 +1316,7 @@ jobs:
         mode: [single-file]
         shard: [1, 2, 3]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1375,7 +1375,7 @@ jobs:
       matrix:
         mode: [single-file]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1440,7 +1440,7 @@ jobs:
         mode: [single-file]
         shard: [1, 2, 3, 4]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1504,7 +1504,7 @@ jobs:
         mode: [single-file]
         shard: [1, 2, 3]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1568,7 +1568,7 @@ jobs:
         mode: [single-file]
         shard: [1, 2, 3]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1632,7 +1632,7 @@ jobs:
       matrix:
         mode: [single-file]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1691,7 +1691,7 @@ jobs:
         mode: [single-file]
         shard: [1, 2, 3]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1754,7 +1754,7 @@ jobs:
       matrix:
         mode: [single-file]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1812,7 +1812,7 @@ jobs:
       matrix:
         mode: [single-file]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1870,7 +1870,7 @@ jobs:
       matrix:
         mode: [single-file]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1933,7 +1933,7 @@ jobs:
       matrix:
         mode: [single-file]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.inputs.branch || github.ref }}
 
@@ -1987,7 +1987,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Setup Rust
         uses: kreuzberg-dev/actions/setup-rust@v1

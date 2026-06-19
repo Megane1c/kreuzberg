@@ -33,7 +33,7 @@ jobs:
     outputs:
       artifact-name: profiling-target
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
@@ -103,7 +103,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
@@ -174,7 +174,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
@@ -257,7 +257,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
@@ -340,7 +340,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
@@ -423,7 +423,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
@@ -508,7 +508,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
@@ -593,7 +593,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
@@ -665,7 +665,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
@@ -737,7 +737,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
@@ -840,7 +840,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
@@ -943,7 +943,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
@@ -1031,7 +1031,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
@@ -1119,7 +1119,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
@@ -1206,7 +1206,7 @@ jobs:
       matrix:
         mode: [single-file, batch]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Free disk space
         run: scripts/ci/benchmarks/free-disk-space.sh
